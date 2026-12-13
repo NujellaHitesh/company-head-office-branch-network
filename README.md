@@ -4,7 +4,7 @@
 
 Designed and implemented a medium-sized enterprise network using **Cisco Packet Tracer**, connecting a Head Office and a Branch Office through an ISP router.
 
-The project demonstrates practical CCNA networking concepts, including VLAN segmentation, inter-VLAN routing, DHCP, WAN connectivity, static routing, NAT/PAT, Access Control Lists (ACLs), and SSH device management.
+This project demonstrates practical CCNA networking concepts, including VLAN segmentation, inter-VLAN routing, DHCP, WAN connectivity, static routing, NAT/PAT, Access Control Lists (ACLs), and SSH device management.
 
 ## Network Architecture
 
@@ -18,7 +18,7 @@ The network consists of:
 
 ### Network Topology
 
-See `Screenshots/01-Network-Topology.png`.
+![Network Topology](Screenshots/01-Network-Topology.png)
 
 ## Technologies and Concepts
 
@@ -69,23 +69,29 @@ See `Screenshots/01-Network-Topology.png`.
 ## Key Implementations
 
 ### 1. VLAN Segmentation
+
 Created separate VLANs for departments at both offices to logically segment the network.
 
 ### 2. Inter-VLAN Routing
-Configured Router-on-a-Stick using 802.1Q subinterfaces to enable communication between permitted VLANs.
+
+Configured Router-on-a-Stick using IEEE 802.1Q subinterfaces to enable communication between permitted VLANs.
 
 ### 3. DHCP
-Configured DHCP pools on both office routers to automatically assign IP addresses, default gateways and DNS settings.
+
+Configured DHCP pools on both office routers to automatically assign IP addresses, default gateways, and DNS settings.
 
 ### 4. WAN and Static Routing
+
 Connected both offices through an ISP router and configured static routes for communication between office networks.
 
 ### 5. NAT and PAT
+
 Configured NAT overload on both office routers to allow internal devices to access an external test destination.
 
 Implemented NAT exemption rules to preserve private IP addresses for inter-office communication.
 
 ### 6. Access Control Lists
+
 Implemented extended ACL security policies:
 
 - HQ: Block HR VLAN 10 from accessing Finance VLAN 30.
@@ -93,6 +99,7 @@ Implemented extended ACL security policies:
 - Permit other traffic according to the configured policies.
 
 ### 7. SSH Management
+
 Configured SSH version 2 for secure remote management of network devices.
 
 ## Verification and Testing
@@ -110,11 +117,43 @@ The following tests were performed:
 - Tested ACL restrictions and permitted traffic.
 - Verified connectivity to the ISP test destination.
 
-## Project Files
+## Screenshots
 
-- `Packet-Tracer/` – Complete Cisco Packet Tracer project file.
-- `Screenshots/` – Configuration and verification screenshots.
-- `Documentation/` – Network addressing and project documentation.
+The following screenshots document the project configuration and verification process.
+
+1. [Network Topology](Screenshots/01-Network-Topology.png)
+2. [HQ VLAN Configuration](Screenshots/02-HQ-VLAN-Configuration.png)
+3. [Branch VLAN Configuration](Screenshots/03-Branch-VLAN-Configuration.png)
+4. [Inter-VLAN Routing](Screenshots/04-Inter-VLAN-Routing.png)
+5. [DHCP Verification](Screenshots/05-DHCP-Verification.png)
+6. [Static Routing](Screenshots/06-Static-Routing.png)
+7. [NAT Configuration](Screenshots/07-NAT-Configuration.png)
+8. [PAT Verification](Screenshots/08-PAT-Verification.png)
+9. [ACL Verification](Screenshots/09-ACL-Verification.png)
+10. [SSH Verification](Screenshots/10-SSH-Verification.png)
+11. [End-to-End Connectivity](Screenshots/11-End-to-End-Connectivity.png)
+
+## Project Structure
+
+```text
+company-head-office-branch-network/
+│
+├── Company-HQ-Branch-Network.pkt
+├── README.md
+│
+└── Screenshots/
+    ├── 01-Network-Topology.png
+    ├── 02-HQ-VLAN-Configuration.png
+    ├── 03-Branch-VLAN-Configuration.png
+    ├── 04-Inter-VLAN-Routing.png
+    ├── 05-DHCP-Verification.png
+    ├── 06-Static-Routing.png
+    ├── 07-NAT-Configuration.png
+    ├── 08-PAT-Verification.png
+    ├── 09-ACL-Verification.png
+    ├── 10-SSH-Verification.png
+    └── 11-End-to-End-Connectivity.png
+```
 
 ## Learning Outcomes
 
@@ -134,3 +173,5 @@ Through this project, I gained practical experience in:
 
 GitHub: https://github.com/NujellaHitesh
 
+**Project Repository:**  
+https://github.com/NujellaHitesh/company-head-office-branch-network
